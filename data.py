@@ -6,7 +6,7 @@ def main():
     random.seed()
     
     # 生成序列长度 N，范围在 [1, 400000]
-    n = random.randint(1, 400000)
+    n = random.randint(1,400000)
     # 生成序列 A，包含 n 个随机整数，每个整数范围在 [0, 2^31-1]
     A = [random.randint(0, (1 << 31) - 1) for _ in range(n)]
     

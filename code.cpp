@@ -105,7 +105,6 @@ int main() {
 #ifdef _RUN_TIME
     clock_t start = clock();
 #endif // _RUN_TIME
-
     fread(&n);
 
     for (size_t i = 1; i <= n; i++) {
